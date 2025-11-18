@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/dest comp jump.iml" filepath="$PROJECT_DIR$/dest comp jump.iml" />
+      <module fileurl="file://$PROJECT_DIR$/linkedList/linkedList.iml" filepath="$PROJECT_DIR$/linkedList/linkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/stack and queues/stack and queues.iml" filepath="$PROJECT_DIR$/stack and queues/stack and queues.iml" />
+    </modules>
+  </component>
+</project>
